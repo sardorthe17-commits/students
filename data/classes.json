@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "gitHub",
+    "floor": 1,
+    "size": 20
+  },
+  {
+    "id": 2,
+    "name": "MFaktor",
+    "floor": 3,
+    "size": 25
+  },
+  {
+    "id": 3,
+    "name": "alixpress",
+    "floor": 2,
+    "size": 30
+  },
+  {
+    "id": 4,
+    "name": "Google",
+    "floor": 4,
+    "size": 22
+  },
+  {
+    "id": 5,
+    "name": "FaceBook",
+    "floor": 5,
+    "size": 28
+  }
+]

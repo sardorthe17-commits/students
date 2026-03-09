@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Alex Hirsh",
+    "age": 19,
+    "class_id": 1
+  },
+  {
+    "id": 2,
+    "name": "John Smith",
+    "age": 18,
+    "class_id": 2
+  },
+  {
+    "id": 3,
+    "name": "Michael Brown",
+    "age": 20,
+    "class_id": 3
+  },
+  {
+    "id": 4,
+    "name": "David Wilson",
+    "age": 19,
+    "class_id": 4
+  },
+  {
+    "id": 5,
+    "name": "Daniel Taylor",
+    "age": 18,
+    "class_id": 5
+  },
+  {
+    "id": 6,
+    "name": "Chris Anderson",
+    "age": 21,
+    "class_id": 1
+  },
+  {
+    "id": 7,
+    "name": "Matthew Thomas",
+    "age": 20,
+    "class_id": 2
+  },
+  {
+    "id": 8,
+    "name": "Andrew Jackson",
+    "age": 19,
+    "class_id": 3
+  },
+  {
+    "id": 9,
+    "name": "Ryan White",
+    "age": 18,
+    "class_id": 4
+  },
+  {
+    "id": 10,
+    "name": "James Harris",
+    "age": 22,
+    "class_id": 5
+  },
+  {
+    "id": 11,
+    "name": "Lucas Martin",
+    "age": 19,
+    "class_id": 1
+  },
+  {
+    "id": 12,
+    "name": "Ethan Thompson",
+    "age": 20,
+    "class_id": 2
+  },
+  {
+    "id": 13,
+    "name": "Noah Garcia",
+    "age": 18,
+    "class_id": 3
+  },
+  {
+    "id": 14,
+    "name": "Liam Martinez",
+    "age": 21,
+    "class_id": 4
+  },
+  {
+    "id": 15,
+    "name": "William Clark",
+    "age": 19,
+    "class_id": 5
+  }
+]
